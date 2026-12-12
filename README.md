@@ -1,101 +1,100 @@
 # Practica Català
 
-[![Abrir Practica Català](https://img.shields.io/badge/Abrir_Practica_Catal%C3%A0-086654?style=for-the-badge)](https://practicacatalaapp-pi.vercel.app/)
+[![Open Practica Català](https://img.shields.io/badge/Open_Practica_Catal%C3%A0-086654?style=for-the-badge)](https://practicacatalaapp-pi.vercel.app/)
 
-Prepara los exámenes de catalán de las Illes Balears desde el móvil o el ordenador. Practica con convocatorias de la CAIB, la UIB y la EBAP, revisa tus errores y crea un test personalizado para volver a intentarlo.
+[![Català](https://img.shields.io/badge/CAT-17384A?style=for-the-badge)](README.ca.md) [![English](https://img.shields.io/badge/EN-086654?style=for-the-badge)](README.md) [![Español](https://img.shields.io/badge/ESP-17384A?style=for-the-badge)](README.es.md)
 
-**A2 · B1 · B2 · C1 · C2** &nbsp; | &nbsp; Sin registro · Sin límite de tiempo
+Prepare for Catalan language exams in the Balearic Islands on your phone or computer. Practise with past papers from CAIB, UIB and EBAP, check your answers and build a revision test from your mistakes.
 
-[Abrir la aplicación](https://practicacatalaapp-pi.vercel.app/) · [Preguntas frecuentes](#preguntas-frecuentes) · [Comunicar un error](#comentarios-y-errores)
+**A2 · B1 · B2 · C1 · C2** · No registration · No time limit
 
-## Guía visual
+[Open the app](https://practicacatalaapp-pi.vercel.app/) · [FAQ](#faq) · [Report an issue](#feedback)
 
-**La guía dura dos minutos.** Cada GIF muestra 20 segundos de uso y se repite automáticamente. El recuadro naranja señala dónde pulsar. Si quieres ir directamente a un ejemplo, elige una sección.
+## Visual guide
 
-[Convocatorias](#1-elegir-un-examen) · [Audio](#2-escuchar-y-responder) · [Lectura](#3-leer-y-continuar) · [Corrección](#4-corregir-y-repetir) · [Materiales](#5-escribir-y-descargar) · [Estadísticas](#6-crear-un-repaso-personalizado)
+Six 20-second clips walk you through the app in two minutes. The orange outline shows where to click. The clips show the Spanish interface. You can switch to English, Catalan, Spanish, French or Italian in the app. Exam materials stay in Catalan.
 
-## 1. Elegir un examen
+[Exams](#1-choose-an-exam) · [Listening](#2-listening) · [Reading](#3-reading) · [Marking](#4-check-your-answers) · [Downloads](#5-writing-and-downloads) · [Statistics](#6-personalised-revision)
 
-En la portada selecciona **nivel, institución, año y mes**. Puedes elegir entre A2, B1, B2, C1 y C2. Las convocatorias disponibles dependen del nivel y la institución. El archivo de consulta de la EBAP incluye pruebas de otros formatos.
+## 1. Choose an exam
 
-Pulsa **Empezar test** para practicar todas las preguntas del examen. Si prefieres trabajar una destreza, baja hasta **Practicar por apartados**. El progreso de cada apartado es independiente del test completo.
+Select the level, institution, year and month. Available sessions vary by level. The EBAP reference archive includes papers in other formats.
 
-![Cómo cambiar el idioma, elegir una convocatoria de C1 y empezar el examen](gifs/01-convocatorias.gif)
+Start the full test or scroll down to practise a single section. Each section saves its own progress separately from the full test.
 
-La interfaz está disponible en catalán, castellano, inglés, francés e italiano. Las preguntas y los materiales del examen permanecen en catalán.
+![Changing the interface language and choosing a C1 exam](gifs/01-convocatorias.gif)
 
-## 2. Escuchar y responder
+## 2. Listening
 
-En **Comprensión oral**, pulsa el botón de reproducción junto a la pregunta. Puedes pausar la grabación o retroceder para escuchar de nuevo un fragmento. El GIF es silencioso. En la web escucharás el audio del examen.
+Press play beside the question. Pause or rewind to hear a passage again. The GIF is silent, but the app plays the exam recording.
 
-![Reproducción de un audio, selección de respuesta y avance a la siguiente pregunta](gifs/02-audio.gif)
+![Playing a recording and answering listening questions](gifs/02-audio.gif)
 
-Pulsa una opción para marcarla. Si vuelves a pulsarla, la pregunta queda en blanco. Puedes cambiar de respuesta hasta que corrijas el test.
+Select an answer to mark it. Select it again to clear it. You can change your answers until you submit the test for marking.
 
-## 3. Leer y continuar
+## 3. Reading
 
-Usa **Ver texto** para consultar la lectura y **Ver pregunta** para volver al enunciado en el documento. Pulsa sobre la página original para ampliarla. El índice **Preguntas** permite saltar a otra pregunta sin recorrerlas una a una.
+Switch between the passage and the question. Select the original page to enlarge it, or use the question index to jump to a different item.
 
-![Cómo alternar entre texto y pregunta, salir y retomar el apartado de lectura](gifs/03-lectura.gif)
+![Switching between a passage and a question and resuming a session](gifs/03-lectura.gif)
 
-Para hacer una pausa, pulsa el logotipo **Català**. Vuelve a la misma convocatoria y selecciona **Continuar** en la modalidad que estabas practicando.
+To take a break, select the **Català** logo. Choose the same exam and section when you return, then resume where you left off.
 
-## 4. Corregir y repetir
+## 4. Check your answers
 
-El ejemplo muestra un test de lengua de 30 preguntas. Se contestan dos y se dejan las demás en blanco para enseñar cómo se calcula el resultado.
+This example shows a 30-question language test with two answers and 28 blanks. Select **Check answers** to see how each category contributes to your result.
 
-![Corrección de lengua con un acierto, un error y una explicación de la solución](gifs/04-lengua.gif)
+![Reviewing a correct answer, a mistake and an explanation](gifs/04-lengua.gif)
 
-Al pulsar **Corregir test**, revisa el resumen y abre cada pregunta desde el índice. La solución aparece en verde y la opción incorrecta que marcaste, en rojo. Las preguntas sin clave quedan fuera de la puntuación. Cuando hay una explicación disponible, la encontrarás debajo de las respuestas.
+Green highlights the correct option. Red marks an incorrect selection. Questions without an answer key do not count towards your score. Where available, explanations appear below the choices.
 
-Con **Repetir errores** puedes centrarte en los fallos de ese intento. Para practicar con preguntas de distintos intentos, utiliza las estadísticas.
+Retry just the mistakes from this attempt, or use Statistics to practise questions from several attempts.
 
-## 5. Escribir y descargar
+## 5. Writing and downloads
 
-En **Expresión escrita** puedes consultar las dos propuestas originales y redactar la respuesta por tu cuenta. Este apartado no tiene corrección automática.
+Open the writing section to read both original prompts. Write your responses separately. The app does not automatically mark written work.
 
-![Cómo consultar los dos ejercicios escritos y localizar los PDF de la convocatoria y del nivel](gifs/05-materiales.gif)
+![Viewing writing prompts and finding the PDF downloads](gifs/05-materiales.gif)
 
-| Si quieres… | Elige |
+| Goal | Download |
 | --- | --- |
-| Practicar las preguntas en papel | Test |
-| Ver la prueba tal como se publicó | Examen publicado |
-| Comprobar la clave oficial | Solucionario, si está disponible |
-| Preparar una sola destreza | PDF del apartado |
-| Imprimir los exámenes del nivel sin soluciones | Cuaderno de práctica |
-| Repasar los tests de lengua de 30 preguntas con la solución subrayada | Cuaderno de repaso, disponible a partir de B1 |
+| Practise on paper | Test |
+| See the original paper | Published exam |
+| Check official answers | Answer key, where available |
+| Focus on one skill | Section PDF |
+| Print all papers for a level without solutions | Practice workbook |
+| Review 30-question language tests with correct answers underlined | Revision workbook, B1 and above |
 
-## 6. Crear un repaso personalizado
+## 6. Personalised revision
 
-Abre **Estadísticas** después de corregir un test. Los resultados se agrupan por nivel. En **Más falladas** o **Más acertadas**, selecciona cuántas preguntas quieres practicar y pulsa **Hacer test de estas preguntas**. Los rankings excluyen las respuestas en blanco y las preguntas sin puntuación.
+Open **Statistics** after marking a test. Results are grouped by level. Choose the questions you get wrong or right most often, select how many to include and start a personalised test. Rankings exclude blanks and unscored items.
 
-![Consulta de aciertos, errores, preguntas repetidas e historial y creación de un test personalizado](gifs/06-estadisticas.gif)
+![Viewing statistics and creating a personalised test](gifs/06-estadisticas.gif)
 
-**Repetidas por año** permite consultar las convocatorias en las que aparece un enunciado y distinguir variantes. Revisa el contexto y las opciones de cada año, ya que pueden cambiar. En **Historial** encontrarás los intentos corregidos.
+Compare recurring questions across exam dates. Check the context and options each time, as they may change. The history view lists your marked attempts.
 
-## Dónde se guarda el progreso
+## Saving your progress
 
-El navegador guarda el idioma, las respuestas y las estadísticas en el dispositivo. Para continuar, usa [la misma dirección](https://practicacatalaapp-pi.vercel.app/) y el mismo perfil del navegador. Si dos personas utilizan el mismo perfil, compartirán el progreso.
+Use the [same web address](https://practicacatalaapp-pi.vercel.app/) and browser profile on the same device. Anyone sharing that profile shares the results.
 
-**Borrar los datos del sitio elimina el progreso.** También puedes perderlo al cerrar una ventana privada o si el navegador borra los datos automáticamente. No hay sincronización entre dispositivos.
+**Clearing site data deletes your progress.** Closing a private window or setting your browser to clear data on exit can also erase it.
 
+## FAQ
 
-## Preguntas frecuentes
+**Do I need to install anything?** Open the web app and choose an exam. The GIFs are just demonstrations.
 
-**¿Cómo empiezo?** Abre la web y elige una convocatoria. No hace falta instalar nada ni descargar los GIF de este repositorio.
+**Can I sync results across devices?** Progress stays in your browser. Account registration is in development.
 
-**¿Puedo consultar los resultados desde otro dispositivo?** Por ahora, el historial está disponible en el perfil del navegador en el que practicaste. El registro de usuarios está en desarrollo.
+**Does my score certify my level?** Scores are for practice only. This independent project does not issue certificates.
 
-**¿El resultado acredita mi nivel?** La puntuación solo sirve para orientar tu práctica. La aplicación es un proyecto independiente y no expide certificados.
+## Feedback
 
-## Comentarios y errores
+Use the repository’s **Issues** tab. Include the level, institution, month, year, section and question number. For audio or download issues, mention your browser. Leave out personal information.
 
-Puedes abrir una incidencia en la pestaña **Issues** de este repositorio. Indica el nivel, la institución, el mes y el año, el apartado y el número de pregunta. Si falla un audio o una descarga, incluye también el navegador que utilizas. Evita compartir datos personales.
+## About
 
-## Acerca del proyecto
+Built with HTML, CSS and JavaScript. Progress is stored in localStorage. Vercel hosts the app and Cloudflare Workers serves the materials. This repository contains the public guide and demonstrations.
 
-La web está desarrollada con HTML, CSS y JavaScript. Guarda el progreso en el navegador mediante localStorage. Utiliza Vercel para la web y Cloudflare Workers para los materiales. Este repositorio reúne la documentación pública y las demostraciones.
+Official sources: [CAIB](https://www.caib.es/webgoib/w/nivell-b2.-proves-de-convocat%C3%B2ries-anteriors-des-del-2020-1), [UIB Idiomes](https://fueib.org/ca/uibidiomes/946/models-examens-de-catala) and [EBAP](https://www.caib.es/sites/catalaebap/ca/).
 
-Consulta las convocatorias originales en [CAIB](https://www.caib.es/webgoib/w/nivell-b2.-proves-de-convocat%C3%B2ries-anteriors-des-del-2020-1), [UIB Idiomes](https://fueib.org/ca/uibidiomes/946/models-examens-de-catala) y [EBAP](https://www.caib.es/sites/catalaebap/ca/).
-
-Creado con ❤️ por [Aitor Santaeugenia](https://github.com/AitorSantaeugenia).
+Made with ❤️ by [Aitor Santaeugenia](https://github.com/AitorSantaeugenia).
