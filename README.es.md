@@ -1,103 +1,161 @@
-# Practica Català
+# Sermonem servare
 
-[![Abrir Practica Català](https://img.shields.io/badge/Abrir_Practica_Catal%C3%A0-086654?style=for-the-badge)](https://practicacatalaapp-pi.vercel.app/)
+[English](README.md) · **Español** · [Català](README.ca.md)
 
-[![Català](https://img.shields.io/badge/CAT-17384A?style=for-the-badge)](README.ca.md) [![English](https://img.shields.io/badge/EN-17384A?style=for-the-badge)](README.md) [![Español](https://img.shields.io/badge/ESP-086654?style=for-the-badge)](README.es.md)
+*Aprender una lengua es mantenerla viva.*
 
-Prepara los exámenes de catalán de las Illes Balears desde el móvil o el ordenador. Practica con convocatorias de la CAIB, la UIB y la EBAP, revisa tus errores y crea un test personalizado para volver a intentarlo.
+Prepara exámenes de **catalán, valenciano, euskera, gallego, español y asturiano** con convocatorias anteriores y modelos oficiales. Escucha los audios, corrige tus respuestas y convierte los fallos en un nuevo test. También puedes explorar las lenguas y variedades que se hablan o se hablaron en España.
 
-**A2 · B1 · B2 · C1 · C2** &nbsp; | &nbsp; Sin registro · Sin límite de tiempo
+**[Abrir la aplicación](https://sermonem-servare.vercel.app/)** · [Probar el C1 de Baleares](https://sermonem-servare.vercel.app/?curso=ca&nivel=C1) · [Aprender y practicar](https://sermonem-servare.vercel.app/#aprendizaje) · [Lenguas y patrimonio](https://sermonem-servare.vercel.app/#/lenguas)
 
-[Abrir la aplicación](https://practicacatalaapp-pi.vercel.app/) · [Preguntas frecuentes](#preguntas-frecuentes) · [Comunicar un error](#comentarios-y-errores)
+**Gratis · Sin registro · Sin publicidad.** Funciona en móvil y ordenador, con modo claro y oscuro. La interfaz está disponible en castellano, catalán, inglés, francés e italiano. Los enunciados y audios conservan el idioma del examen.
 
-## Guía visual
+## Tu primer examen
 
-**La guía dura dos minutos.** Cada GIF muestra 20 segundos de uso y se repite automáticamente. El recuadro naranja señala dónde pulsar. Si quieres ir directamente a un ejemplo, elige una sección.
+1. Elige **Català · Illes Balears** y pulsa **C1**.
+2. En **Convocatorias**, selecciona **CAIB**, **2026** y **mayo**.
+3. Pulsa **Empezar test** para responder las 50 preguntas (20 de comprensión y 30 de lengua). Si prefieres una sesión corta, elige un apartado. Cada apartado guarda su progreso por separado.
 
-[Convocatorias](#1-elegir-un-examen) · [Audio](#2-escuchar-y-responder) · [Lectura](#3-leer-y-continuar) · [Corrección](#4-corregir-y-repetir) · [Materiales](#5-escribir-y-descargar) · [Estadísticas](#6-crear-un-repaso-personalizado)
+![Desde la portada hasta los filtros del C1 de Baleares y el inicio del test de mayo de 2026](gifs/01-convocatorias.gif)
 
-## 1. Elegir un examen
+## Exámenes por lengua y territorio
 
-En la portada selecciona **nivel, institución, año y mes**. Puedes elegir entre A2, B1, B2, C1 y C2. Las convocatorias disponibles dependen del nivel y la institución. El archivo de consulta de la EBAP incluye pruebas de otros formatos.
+En diciembre de 2026 hay **455 pruebas y modelos**. De ellos, 406 permiten responder preguntas en pantalla y 49 proponen tareas abiertas. El catálogo incluye 14.573 preguntas, de las que 14.442 son puntuables. Los enlaces de la tabla abren el C1 de cada catálogo.
 
-Pulsa **Empezar test** para practicar todas las preguntas del examen. Si prefieres trabajar una destreza, baja hasta **Practicar por apartados**. El progreso de cada apartado es independiente del test completo.
+| Lengua y territorio | Niveles | Pruebas | Interactivas | Entidades y certificados |
+| --- | --- | ---: | ---: | --- |
+| [Català · Illes Balears](https://sermonem-servare.vercel.app/?curso=ca&nivel=C1) | A2–C2 | 99 | 99 | CAIB, UIB, EBAP |
+| [Valencià · Comunitat Valenciana](https://sermonem-servare.vercel.app/?curso=ca-valencia&nivel=C1) | A2–C2 | 148 | 148 | CIEACOVA, JQCV, EOI CV |
+| [Català · Catalunya](https://sermonem-servare.vercel.app/?curso=ca-ct&nivel=C1) | A1–C2 | 27 | 23 | Generalitat, CPNL, EOI Catalunya, Institut Ramon Llull, CIFALC, UAB, Departament de Justícia |
+| [Euskara · Euskadi / Nafarroa](https://sermonem-servare.vercel.app/?curso=eu&nivel=C1) | A2–C2 | 113 | 112 | IVAP, HABE, EOI Euskadi, EGA Navarra, EGA Euskadi |
+| [Galego · Galicia](https://sermonem-servare.vercel.app/?curso=gl&nivel=C1) | A2–C2 | 48 | 5 | CELGA, EOI Galicia |
+| [Español](https://sermonem-servare.vercel.app/?curso=es&nivel=C1) | A1–C2 | 18 | 18 | Instituto Cervantes (DELE), EOI Galicia |
+| [Asturianu · Asturias](https://sermonem-servare.vercel.app/?curso=ast&nivel=C1) | B2, C1 | 2 | 1 | Educastur |
 
-![Cómo cambiar el idioma, elegir una convocatoria de C1 y empezar el examen](gifs/01-convocatorias.gif)
+El **Archivo de consulta** reúne material adicional, como el A2 de asturiano. Para esta lengua, el B2 ofrece tareas abiertas y el C1 incluye un test. El enlace de gallego C1 abre una tarea de respuesta libre de CELGA. Las tarjetas indican el último material disponible. Si la próxima convocatoria figura como pendiente, consulta las fechas en la web de la entidad.
 
-La interfaz está disponible en catalán, castellano, inglés, francés e italiano. Las preguntas y los materiales del examen permanecen en catalán.
+## Cómo practicar
 
-## 2. Escuchar y responder
+### Comprensión oral
 
-En **Comprensión oral**, pulsa el botón de reproducción junto a la pregunta. Puedes pausar la grabación o retroceder para escuchar de nuevo un fragmento. El GIF es silencioso. En la web escucharás el audio del examen.
+Abre el apartado y reproduce la grabación. Puedes elegir una opción o marcar verdadero o falso según el ejercicio. Pulsa otra vez la misma respuesta para dejarla en blanco. El audio se escucha en la aplicación. El GIF es silencioso.
 
-![Reproducción de un audio, selección de respuesta y avance a la siguiente pregunta](gifs/02-audio.gif)
+<details>
+<summary>Ver GIF · Comprensión oral</summary>
 
-Pulsa una opción para marcarla. Si vuelves a pulsarla, la pregunta queda en blanco. Puedes cambiar de respuesta hasta que corrijas el test.
+![Reproductor de audio, selección de respuesta y paso a la siguiente pregunta](gifs/02-audio.gif)
 
-## 3. Leer y continuar
+</details>
 
-Usa **Ver texto** para consultar la lectura y **Ver pregunta** para volver al enunciado en el documento. Pulsa sobre la página original para ampliarla. El índice **Preguntas** permite saltar a otra pregunta sin recorrerlas una a una.
+### Comprensión lectora
 
-![Cómo alternar entre texto y pregunta, salir y retomar el apartado de lectura](gifs/03-lectura.gif)
+Usa **Ver texto** y **Ver pregunta** para alternar entre la lectura y el enunciado. Despliega **Preguntas** para saltar a otra o vuelve a **Convocatorias** para continuar más tarde.
 
-Para hacer una pausa, pulsa el logotipo **Català**. Vuelve a la misma convocatoria y selecciona **Continuar** en la modalidad que estabas practicando.
+<details>
+<summary>Ver GIF · Comprensión lectora</summary>
 
-## 4. Corregir y repetir
+![Lectura de un texto, índice de preguntas y reanudación del apartado](gifs/03-lectura.gif)
 
-El ejemplo muestra un test de lengua de 30 preguntas. Se contestan dos y se dejan las demás en blanco para enseñar cómo se calcula el resultado.
+</details>
 
-![Corrección de lengua con un acierto, un error y una explicación de la solución](gifs/04-lengua.gif)
+### Corrección y repaso
 
-Al pulsar **Corregir test**, revisa el resumen y abre cada pregunta desde el índice. La solución aparece en verde y la opción incorrecta que marcaste, en rojo. Las preguntas sin clave quedan fuera de la puntuación. Cuando hay una explicación disponible, la encontrarás debajo de las respuestas.
+Pulsa **Corregir test** para ver aciertos, errores y respuestas en blanco. La solución aparece en verde cuando hay una clave válida. Consulta la explicación si está disponible y elige **Repetir errores**. Las preguntas excluidas o sin solución válida quedan fuera de la puntuación.
 
-Con **Repetir errores** puedes centrarte en los fallos de ese intento. Para practicar con preguntas de distintos intentos, utiliza las estadísticas.
+<details>
+<summary>Ver GIF · Corrección y repaso</summary>
 
-## 5. Escribir y descargar
+![Corrección de dos respuestas de gramática y acceso al repaso de errores](gifs/04-lengua.gif)
 
-En **Expresión escrita** puedes consultar las dos propuestas originales y redactar la respuesta por tu cuenta. Este apartado no tiene corrección automática.
+</details>
 
-![Cómo consultar los dos ejercicios escritos y localizar los PDF de la convocatoria y del nivel](gifs/05-materiales.gif)
+### PDF y expresión escrita
 
-| Si quieres… | Elige |
-| --- | --- |
-| Practicar las preguntas en papel | Test |
-| Ver la prueba tal como se publicó | Examen publicado |
-| Comprobar la clave oficial | Solucionario, si está disponible |
-| Preparar una sola destreza | PDF del apartado |
-| Imprimir los exámenes del nivel sin soluciones | Cuaderno de práctica |
-| Repasar los tests de lengua de 30 preguntas con la solución subrayada | Cuaderno de repaso, disponible a partir de B1 |
+Según la convocatoria, puedes descargar el examen, el solucionario o un apartado. Al final de la página encontrarás los cuadernos disponibles para esa lengua, territorio y nivel. El recopilatorio de lengua del **C1 de Baleares** reúne **810 preguntas de 27 pruebas**. Las respuestas conocidas aparecen subrayadas en verde. Para practicar sin pistas, elige el cuaderno sin soluciones.
 
-## 6. Crear un repaso personalizado
+Las tareas de expresión escrita permiten consultar las propuestas. En las que admiten borradores puedes guardar el texto y contar las palabras. La redacción no se corrige automáticamente.
 
-Abre **Estadísticas** después de corregir un test. Los resultados se agrupan por nivel. En **Más falladas** o **Más acertadas**, selecciona cuántas preguntas quieres practicar y pulsa **Hacer test de estas preguntas**. Los rankings excluyen las respuestas en blanco y las preguntas sin puntuación.
+<details>
+<summary>Ver GIF · PDF y expresión escrita</summary>
 
-![Consulta de aciertos, errores, preguntas repetidas e historial y creación de un test personalizado](gifs/06-estadisticas.gif)
+![Enlaces a los PDF del examen, propuestas de escritura y cuadernos de C1](gifs/05-materiales.gif)
 
-**Repetidas por año** permite consultar las convocatorias en las que aparece un enunciado y distinguir variantes. Revisa el contexto y las opciones de cada año, ya que pueden cambiar. En **Historial** encontrarás los intentos corregidos.
+</details>
 
-## Dónde se guarda el progreso
+### Estadísticas por lengua, territorio y nivel
 
-El navegador guarda el idioma, las respuestas y las estadísticas en el dispositivo. Para continuar, usa [la misma dirección](https://practicacatalaapp-pi.vercel.app/) y el mismo perfil del navegador. Si dos personas utilizan el mismo perfil, compartirán el progreso.
+Abre **Estadísticas** después de elegir el nivel. **Más falladas** y **Más acertadas** usan los intentos corregidos y omiten respuestas en blanco y preguntas excluidas. Desde la lista puedes crear un test de repaso. **Historial** muestra los resultados por intento.
 
-**Borrar los datos del sitio elimina el progreso.** También puedes perderlo al cerrar una ventana privada o si el navegador borra los datos automáticamente. No hay sincronización entre dispositivos.
+**Repetidas por año** funciona incluso antes de tu primer test. Compara los enunciados de años distintos y comprueba si cambian las opciones o el contexto.
 
+<details>
+<summary>Ver GIF · Estadísticas por lengua, territorio y nivel</summary>
 
-## Preguntas frecuentes
+![Estadísticas en modo oscuro con errores, aciertos, preguntas repetidas e historial](gifs/06-estadisticas.gif)
 
-**¿Cómo empiezo?** Abre la web y elige una convocatoria. No hace falta instalar nada ni descargar los GIF de este repositorio.
+</details>
 
-**¿Puedo consultar los resultados desde otro dispositivo?** Por ahora, el historial está disponible en el perfil del navegador en el que practicaste. El registro de usuarios está en desarrollo.
+### Favoritos y tests personalizados
 
-**¿El resultado acredita mi nivel?** La puntuación solo sirve para orientar tu práctica. La aplicación es un proyecto independiente y no expide certificados.
+Marca una convocatoria con la estrella para volver a abrirla desde la portada. La **×** la quita de favoritos y conserva tus resultados. En **Test personalizado**, elige el apartado, el número de preguntas, el orden y el tiempo. Con **0 minutos** practicas sin límite. Si activas el temporizador, sigue corriendo aunque cierres la página.
 
-## Comentarios y errores
+<details>
+<summary>Ver GIF · Favoritos y tests personalizados</summary>
 
-Puedes abrir una incidencia en la pestaña **Issues** de este repositorio. Indica el nivel, la institución, el mes y el año, el apartado y el número de pregunta. Si falla un audio o una descarga, incluye también el navegador que utilizas. Evita compartir datos personales.
+![Configuración de un test de diez preguntas y eliminación de un favorito desde la portada](gifs/07-favoritos.gif)
 
-## Acerca del proyecto
+</details>
 
-La web está desarrollada con HTML, CSS y JavaScript. Guarda el progreso en el navegador mediante localStorage. Utiliza Vercel para la web y Cloudflare Workers para los materiales. Este repositorio reúne la documentación pública y las demostraciones.
+## Más allá de los exámenes
 
-Consulta las convocatorias originales en [CAIB](https://www.caib.es/webgoib/w/nivell-b2.-proves-de-convocat%C3%B2ries-anteriors-des-del-2020-1), [UIB Idiomes](https://fueib.org/ca/uibidiomes/946/models-examens-de-catala) y [EBAP](https://www.caib.es/sites/catalaebap/ca/).
+### Lenguas y patrimonio
 
-Creado con ❤️ por [Aitor Santaeugenia](https://github.com/AitorSantaeugenia).
+Busca entre **45 fichas de lenguas y variedades** y una colección de bibliotecas y archivos, con 116 recursos en total. Filtra por época o territorio, guarda fichas y marca recursos estudiados. Por ejemplo, abre la [ficha del menorquín](https://sermonem-servare.vercel.app/#/lenguas/menorquin) y anota una expresión que hayas oído. Explora el léxico comparado, el atlas histórico, las grabaciones y la práctica cultural. Pulsa **Certificatio** para volver a los exámenes.
+
+<details>
+<summary>Ver GIF · Lenguas y patrimonio</summary>
+
+![Búsqueda del menorquín, favoritos de patrimonio y comparación de vocabulario](gifs/08-patrimonio.gif)
+
+</details>
+
+### Aprender y practicar
+
+En la [portada](https://sermonem-servare.vercel.app/#aprendizaje) tienes nueve rutas con cursos, diccionarios, vídeos, ejercicios y espacio para notas. Puedes explorar aranés, aragonés, leonés, eonaviego, estremeñu, A Fala, lengua de signos española (LSE), lengua de signos catalana (LSC) y asturiano. Los recursos y las pruebas oficiales disponibles varían según la lengua.
+
+<details>
+<summary>Ver GIF · Aprender y practicar</summary>
+
+![Apertura de un curso de aranés, nota personal y enlace a su ficha de patrimonio](gifs/09-aprendizaje.gif)
+
+</details>
+
+## Cómo conservar tu progreso
+
+### Práctica sin conexión y copia de seguridad
+
+1. Si la convocatoria ofrece **Practicar sin conexión**, calcula su tamaño y guarda los archivos antes de desconectarte. Los enlaces externos y los recopilatorios necesitan conexión para descargarse.
+2. Pulsa **Exportar progreso** para guardar un JSON con las respuestas, el historial, los favoritos, los borradores, las notas de todas las lenguas y las preferencias de idioma y tema.
+3. En el navegador de destino, pulsa **Importar progreso** y selecciona el archivo de hasta 8 MiB. La importación sustituye los registros coincidentes, incluido el historial si está en la copia, y conserva los demás. Los archivos para uso sin conexión se guardan por separado.
+
+<details>
+<summary>Ver GIF · Práctica sin conexión y copia de seguridad</summary>
+
+![Cálculo del espacio, guardado de una convocatoria y botones de exportación e importación](gifs/10-progreso.gif)
+
+</details>
+
+> [!IMPORTANT]
+> El progreso se guarda en este navegador y dispositivo. Si borras los datos del sitio o cierras una sesión privada, puedes perderlo. Exporta una copia antes de cambiar de navegador y guárdala en un lugar privado.
+
+## Sobre el proyecto
+
+**Sermonem servare** nació como *Practica Català*. Este repositorio contiene las guías públicas y las demostraciones. La [aplicación](https://sermonem-servare.vercel.app/) usa HTML, CSS y JavaScript, con almacenamiento local y un servicio de caché para la práctica sin conexión. Se aloja en Vercel y sirve materiales a través de Cloudflare Workers.
+
+¿Has detectado un error? [Abre una incidencia](https://github.com/AitorSantaeugenia/sermonem-servare/issues) o escribe a [wrongdevs@gmail.com](mailto:wrongdevs@gmail.com). Indica la lengua, el nivel, la entidad, la fecha, el apartado y el número de pregunta. Para problemas de audio o descargas, añade el navegador. Evita publicar datos personales o copias de progreso.
+
+Es un proyecto independiente. Los resultados son orientativos y no acreditan un nivel oficial. Los materiales pertenecen a sus respectivos titulares. Para consultar las condiciones de una prueba, acude a la entidad convocante.
+
+[Aviso legal](https://sermonem-servare.vercel.app/legal/) · [Privacidad](https://sermonem-servare.vercel.app/privacidad/) · [Créditos y fuentes](https://sermonem-servare.vercel.app/creditos/)
+
+Creado con ❤️ por [Aitor Santaeugenia](https://github.com/AitorSantaeugenia). Si te resulta útil, puedes ayudar a mantenerlo gratuito con [un café](https://buymeacoffee.com/wrongdevdkn) o a través de [PayPal](https://paypal.me/wrongdevdarkstein).

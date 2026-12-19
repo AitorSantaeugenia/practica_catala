@@ -1,100 +1,161 @@
-# Practica Català
+# Sermonem servare
 
-[![Open Practica Català](https://img.shields.io/badge/Open_Practica_Catal%C3%A0-086654?style=for-the-badge)](https://practicacatalaapp-pi.vercel.app/)
+**English** · [Español](README.es.md) · [Català](README.ca.md)
 
-[![Català](https://img.shields.io/badge/CAT-17384A?style=for-the-badge)](README.ca.md) [![English](https://img.shields.io/badge/EN-086654?style=for-the-badge)](README.md) [![Español](https://img.shields.io/badge/ESP-17384A?style=for-the-badge)](README.es.md)
+*Learning a language keeps it alive.*
 
-Prepare for Catalan language exams in the Balearic Islands on your phone or computer. Practise with past papers from CAIB, UIB and EBAP, check your answers and build a revision test from your mistakes.
+Prepare for exams in **Catalan, Valencian, Basque, Galician, Spanish and Asturian** with past papers and official sample tests. Listen to the recordings, check your answers and turn mistakes into a new revision test. You can also explore the languages and varieties spoken in Spain today and in the past.
 
-**A2 · B1 · B2 · C1 · C2** · No registration · No time limit
+**[Open the app](https://sermonem-servare.vercel.app/)** · [Try Balearic Catalan C1](https://sermonem-servare.vercel.app/?curso=ca&nivel=C1) · [Learn and practise](https://sermonem-servare.vercel.app/#aprendizaje) · [Languages and heritage](https://sermonem-servare.vercel.app/#/lenguas)
 
-[Open the app](https://practicacatalaapp-pi.vercel.app/) · [FAQ](#faq) · [Report an issue](#feedback)
+**Free · No sign-up · No ads.** Use a phone or computer in light or dark mode. The interface supports English, Spanish, Catalan, French and Italian. Exam questions and recordings stay in their original language.
 
-## Visual guide
+## Your first exam
 
-Six 20-second clips walk you through the app in two minutes. The orange outline shows where to click. The clips show the Spanish interface. You can switch to English, Catalan, Spanish, French or Italian in the app. Exam materials stay in Catalan.
+1. Find **Català · Illes Balears** and select **C1**.
+2. In **Exam sessions**, choose **CAIB**, **2026** and **May**.
+3. Select **Start test** for all 50 questions, including 20 on listening and reading and 30 on language use. Short on time? Pick a single section. The app tracks progress in each section separately from the full test.
 
-[Exams](#1-choose-an-exam) · [Listening](#2-listening) · [Reading](#3-reading) · [Marking](#4-check-your-answers) · [Downloads](#5-writing-and-downloads) · [Statistics](#6-personalised-revision)
+![Selecting Balearic Catalan C1, filtering by date and finding the May 2026 test](gifs/en/01-convocatorias.gif)
 
-## 1. Choose an exam
+## Exams by language and region
 
-Select the level, institution, year and month. Available sessions vary by level. The EBAP reference archive includes papers in other formats.
+As of December 2026, the catalogue includes **455 papers and sample tests**. You can answer questions on screen in 406 of them. The other 49 offer open-ended tasks. Of the 14,573 questions, 14,442 count towards a score. Each link below opens the C1 level for that catalogue.
 
-Start the full test or scroll down to practise a single section. Each section saves its own progress separately from the full test.
+| Language and region | Levels | Papers | Interactive | Institutions and certificates |
+| --- | --- | ---: | ---: | --- |
+| [Català · Illes Balears](https://sermonem-servare.vercel.app/?curso=ca&nivel=C1) | A2–C2 | 99 | 99 | CAIB, UIB, EBAP |
+| [Valencià · Comunitat Valenciana](https://sermonem-servare.vercel.app/?curso=ca-valencia&nivel=C1) | A2–C2 | 148 | 148 | CIEACOVA, JQCV, EOI CV |
+| [Català · Catalunya](https://sermonem-servare.vercel.app/?curso=ca-ct&nivel=C1) | A1–C2 | 27 | 23 | Generalitat, CPNL, EOI Catalunya, Institut Ramon Llull, CIFALC, UAB, Departament de Justícia |
+| [Euskara · Euskadi / Nafarroa](https://sermonem-servare.vercel.app/?curso=eu&nivel=C1) | A2–C2 | 113 | 112 | IVAP, HABE, EOI Euskadi, EGA Navarra, EGA Euskadi |
+| [Galego · Galicia](https://sermonem-servare.vercel.app/?curso=gl&nivel=C1) | A2–C2 | 48 | 5 | CELGA, EOI Galicia |
+| [Español](https://sermonem-servare.vercel.app/?curso=es&nivel=C1) | A1–C2 | 18 | 18 | Instituto Cervantes (DELE), EOI Galicia |
+| [Asturianu · Asturias](https://sermonem-servare.vercel.app/?curso=ast&nivel=C1) | B2, C1 | 2 | 1 | Educastur |
 
-![Changing the interface language and choosing a C1 exam](gifs/01-convocatorias.gif)
+The **Reference archive** includes additional material such as Asturian A2. For Asturian, B2 offers open-ended tasks and C1 includes an interactive test. The Galician C1 link opens an open-ended CELGA task. Each language card shows the latest material available. If the next exam date is pending, check the institution’s website.
 
-## 2. Listening
+## How to practise
 
-Press play beside the question. Pause or rewind to hear a passage again. The GIF is silent, but the app plays the exam recording.
+### Listening
 
-![Playing a recording and answering listening questions](gifs/02-audio.gif)
+Open the listening section and play the recording. Depending on the exercise, pick an option or decide whether a statement is true or false. Select the same answer again to clear it. The GIF is silent. You can hear the recording in the app.
 
-Select an answer to mark it. Select it again to clear it. You can change your answers until you submit the test for marking.
+<details>
+<summary>Watch the GIF · Listening</summary>
 
-## 3. Reading
+![Playing a recording, selecting an answer and moving to the next question](gifs/en/02-audio.gif)
 
-Switch between the passage and the question. Select the original page to enlarge it, or use the question index to jump to a different item.
+</details>
 
-![Switching between a passage and a question and resuming a session](gifs/03-lectura.gif)
+### Reading
 
-To take a break, select the **Català** logo. Choose the same exam and section when you return, then resume where you left off.
+Switch between **View text** and **View question** to check a passage as you answer. Expand **Questions** to jump to a different item or return to **Exam sessions** to pick up where you left off.
 
-## 4. Check your answers
+<details>
+<summary>Watch the GIF · Reading</summary>
 
-This example shows a 30-question language test with two answers and 28 blanks. Select **Check answers** to see how each category contributes to your result.
+![Reading a passage, using the question index and resuming a section](gifs/en/03-lectura.gif)
 
-![Reviewing a correct answer, a mistake and an explanation](gifs/04-lengua.gif)
+</details>
 
-Green highlights the correct option. Red marks an incorrect selection. Questions without an answer key do not count towards your score. Where available, explanations appear below the choices.
+### Checking answers and revising
 
-Retry just the mistakes from this attempt, or use Statistics to practise questions from several attempts.
+Select **Check answers** to see which questions you got right, missed or left blank. Where a valid answer key exists, the correct answer appears in green. Read the explanation if available, then select **Retry missed questions**. Excluded questions and those without a valid key do not count towards your score.
 
-## 5. Writing and downloads
+<details>
+<summary>Watch the GIF · Checking answers and revising</summary>
 
-Open the writing section to read both original prompts. Write your responses separately. The app does not automatically mark written work.
+![Checking two grammar answers and finding the option to retry mistakes](gifs/en/04-lengua.gif)
 
-![Viewing writing prompts and finding the PDF downloads](gifs/05-materiales.gif)
+</details>
 
-| Goal | Download |
-| --- | --- |
-| Practise on paper | Test |
-| See the original paper | Published exam |
-| Check official answers | Answer key, where available |
-| Focus on one skill | Section PDF |
-| Print all papers for a level without solutions | Practice workbook |
-| Review 30-question language tests with correct answers underlined | Revision workbook, B1 and above |
+### PDF workbooks and writing tasks
 
-## 6. Personalised revision
+Depending on the exam, you can download the whole paper, the answer key or a single section. At the bottom of the page, look for workbooks for your language, region and level. The **Balearic Catalan C1** language workbook brings together **810 questions from 27 papers**. Known answers are underlined in green. For a test without hints, choose the practice booklet without answers.
 
-Open **Statistics** after marking a test. Results are grouped by level. Choose the questions you get wrong or right most often, select how many to include and start a personalised test. Rankings exclude blanks and unscored items.
+Open the writing section to read the prompts. Where a draft editor is available, you can save your text and track the word count. Written work is not marked automatically.
 
-![Viewing statistics and creating a personalised test](gifs/06-estadisticas.gif)
+<details>
+<summary>Watch the GIF · PDF workbooks and writing tasks</summary>
 
-Compare recurring questions across exam dates. Check the context and options each time, as they may change. The history view lists your marked attempts.
+![Finding exam PDFs, writing prompts and the C1 workbooks](gifs/en/05-materiales.gif)
 
-## Saving your progress
+</details>
 
-Use the [same web address](https://practicacatalaapp-pi.vercel.app/) and browser profile on the same device. Anyone sharing that profile shares the results.
+### Statistics by language, region and level
 
-**Clearing site data deletes your progress.** Closing a private window or setting your browser to clear data on exit can also erase it.
+After choosing a level, open **Statistics**. **Most missed** and **Most correct answers** use your marked attempts and skip blank answers and excluded questions. Build a revision test from the list or open **History** to see individual attempts.
 
-## FAQ
+**Repeated across years** works even before your first attempt. Compare recurring questions from different years and check whether the options or context have changed.
 
-**Do I need to install anything?** Open the web app and choose an exam. The GIFs are just demonstrations.
+<details>
+<summary>Watch the GIF · Statistics by language, region and level</summary>
 
-**Can I sync results across devices?** Progress stays in your browser. Account registration is in development.
+![Dark mode statistics showing mistakes, correct answers, recurring questions and history](gifs/en/06-estadisticas.gif)
 
-**Does my score certify my level?** Scores are for practice only. This independent project does not issue certificates.
+</details>
 
-## Feedback
+### Favourites and custom tests
 
-Use the repository’s **Issues** tab. Include the level, institution, month, year, section and question number. For audio or download issues, mention your browser. Leave out personal information.
+Select the star to save an exam session on the home page. The **×** removes a favourite and keeps your results. In **Custom test**, choose a section, question count, order and time limit. Set **0 minutes** for untimed practice. If you start a timer, it keeps running even when you close the page.
 
-## About
+<details>
+<summary>Watch the GIF · Favourites and custom tests</summary>
 
-Built with HTML, CSS and JavaScript. Progress is stored in localStorage. Vercel hosts the app and Cloudflare Workers serves the materials. This repository contains the public guide and demonstrations.
+![Setting up a ten-question test and removing a favourite on the home page](gifs/en/07-favoritos.gif)
 
-Official sources: [CAIB](https://www.caib.es/webgoib/w/nivell-b2.-proves-de-convocat%C3%B2ries-anteriors-des-del-2020-1), [UIB Idiomes](https://fueib.org/ca/uibidiomes/946/models-examens-de-catala) and [EBAP](https://www.caib.es/sites/catalaebap/ca/).
+</details>
 
-Made with ❤️ by [Aitor Santaeugenia](https://github.com/AitorSantaeugenia).
+## Beyond the exams
+
+### Languages and heritage
+
+Browse **45 language and variety profiles** and a collection of libraries and archives, with 116 resources in all. Filter by period or region, save favourites and mark resources as studied. For example, open the [Menorcan profile](https://sermonem-servare.vercel.app/#/lenguas/menorquin) and note an expression you hear. Compare vocabulary, explore the historical atlas, listen to recordings or try the cultural quiz. Choose **Certificatio** to return to the exams.
+
+<details>
+<summary>Watch the GIF · Languages and heritage</summary>
+
+![Looking up Menorcan, saving a heritage profile and comparing vocabulary](gifs/en/08-patrimonio.gif)
+
+</details>
+
+### Learn and practise
+
+The [home page](https://sermonem-servare.vercel.app/#aprendizaje) has nine learning paths with courses, dictionaries, videos, activities and space for notes. Explore Aranese, Aragonese, Leonese, Eonaviego, Estremeñu, A Fala, Spanish Sign Language (LSE), Catalan Sign Language (LSC) and Asturian. Resources and official exam links vary by language.
+
+<details>
+<summary>Watch the GIF · Learn and practise</summary>
+
+![Opening an Aranese course, writing a personal note and finding the heritage profile](gifs/en/09-aprendizaje.gif)
+
+</details>
+
+## Keeping your progress
+
+### Offline practice and backups
+
+1. Where **Practicar sin conexión** is available, check the size of the exam and save the files before going offline. You need a connection to open external links and download compiled workbooks.
+2. Select **Export progress** to save a JSON file with answers, history, favourites, drafts, notes across all languages, language preferences and theme settings.
+3. In the destination browser, select **Import progress** and choose the file, up to 8 MiB. Importing replaces matching records, including history if present in the backup, and keeps other records. Offline exam files are stored separately.
+
+<details>
+<summary>Watch the GIF · Offline practice and backups</summary>
+
+![Checking storage, saving an exam offline and finding the export and import buttons](gifs/en/10-progreso.gif)
+
+</details>
+
+> [!IMPORTANT]
+> Progress stays in this browser on this device. Clearing site data or closing a private session can erase it. Export a backup before switching browsers and keep it somewhere private.
+
+## About the project
+
+**Sermonem servare** started as *Practica Català*. This repository contains the public guides and demonstrations. The [web app](https://sermonem-servare.vercel.app/) uses HTML, CSS and JavaScript, with local storage and a service worker for offline practice. Vercel hosts the app and Cloudflare Workers serve study materials.
+
+Found a mistake? [Open an issue](https://github.com/AitorSantaeugenia/sermonem-servare/issues) or email [wrongdevs@gmail.com](mailto:wrongdevs@gmail.com). Include the language, level, institution, exam date, section and question number. For audio or download issues, include your browser. Keep personal information and progress backups private.
+
+This is an independent project. Scores are for practice and do not certify a language level. Study materials belong to their respective rights holders. Check the examining institution’s website for official requirements.
+
+[Legal notice](https://sermonem-servare.vercel.app/legal/) · [Privacy](https://sermonem-servare.vercel.app/privacidad/) · [Credits and sources](https://sermonem-servare.vercel.app/creditos/)
+
+Made with ❤️ by [Aitor Santaeugenia](https://github.com/AitorSantaeugenia). If you find it useful, you can help keep it free by [buying me a coffee](https://buymeacoffee.com/wrongdevdkn) or contributing via [PayPal](https://paypal.me/wrongdevdarkstein).
